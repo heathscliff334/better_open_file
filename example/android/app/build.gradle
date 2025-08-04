@@ -39,7 +39,7 @@ android {
     defaultConfig {
         // Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
         applicationId "com.crazecoder.openfileexample"
-        minSdkVersion 23
+        minSdkVersion 22
         targetSdkVersion 35
         versionCode flutterVersionCode.toInteger()
         versionName flutterVersionName
